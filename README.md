@@ -21,6 +21,12 @@
 [![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#)
 
+<br/>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=thammarat-ai&label=Profile%20Views&color=2E90FA&style=for-the-badge)](https://github.com/thammarat-ai)
+[![Followers](https://img.shields.io/github/followers/thammarat-ai?label=Followers&style=for-the-badge&color=2E90FA&logo=github&logoColor=white)](https://github.com/thammarat-ai?tab=followers)
+[![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fthammarat-ai&query=%24.public_repos&label=Public%20Repos&color=2E90FA&style=for-the-badge&logo=github&logoColor=white)](https://github.com/thammarat-ai?tab=repositories)
+
 </div>
 
 ---
@@ -41,6 +47,21 @@
 
 * 🇹🇭 **Top GitHub Developer in Thailand:** Dynamically tracked via [gayanvoice/top-github-users](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/thailand.md) (Public Contributions)
 * 🎓 **Academic & Research Impact:** Computer Science & Geoinformatics Lecturer supervising software engineering & cloud infrastructure programs
+
+---
+
+## 🎯 Focus Areas
+
+<div align="center">
+
+[![GeoAI](https://img.shields.io/badge/GeoAI-2E90FA?style=for-the-badge&logo=openstreetmap&logoColor=white)](https://github.com/thammarat-ai)
+[![Remote Sensing](https://img.shields.io/badge/Remote%20Sensing-2E90FA?style=for-the-badge&logo=satellite&logoColor=white)](https://github.com/thammarat-ai)
+[![LLM Architect](https://img.shields.io/badge/LLM%20Architect-2E90FA?style=for-the-badge&logo=ollama&logoColor=white)](https://github.com/thammarat-ai)
+[![Disaster Management](https://img.shields.io/badge/Disaster%20Management-2E90FA?style=for-the-badge&logo=openlayers&logoColor=white)](https://github.com/thammarat-ai)
+[![Open to Collaborate](https://img.shields.io/badge/Open%20to%20Collaborate-2E90FA?style=for-the-badge&logo=handshake&logoColor=white)](https://github.com/thammarat-ai)
+[![PhD Candidate](https://img.shields.io/badge/PhD%20Candidate-2E90FA?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/thammarat-ai)
+
+</div>
 
 ---
 
