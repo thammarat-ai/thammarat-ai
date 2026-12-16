@@ -105,10 +105,22 @@
 <br/><br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=thammarat-ai&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=thammarat-ai&theme=tokyonight&hide_border=true&locale=th" />
 </div>
 
 
+
+---
+
+## ⏰ Coding Hours
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=thammarat-ai&theme=tokyonight&utcOffset=7" height="200" alt="Commits by hour of day (UTC+7)" />
+
+</div>
+
+<p align="center"><i>Commits by hour of day — UTC+7 (Asia/Bangkok)</i></p>
 
 ---
 
